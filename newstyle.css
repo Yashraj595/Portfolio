@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  background: black;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  align-items: center;
+}
+
+/* NAV LINKS */
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 6px 12px;
+}
+
+/* ACTIVE (ON CLICK) */
+.navbar a:focus {
+  color: aqua;
+  border-bottom: 2px solid aqua;
+}
+
+/* SECTIONS */
+.box {
+  min-height: 700px;
+  padding-top: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+}
+
+/* COLORS */
+.home {
+  background: red;
+}
+
+.about {
+  background: green;
+}
+
+.services {
+  background: blue;
+}
+
+.contact {
+  background: orange;
+}
+
+/* FIX NAVBAR OVERLAP */
+section {
+  scroll-margin-top: 70px;
+}

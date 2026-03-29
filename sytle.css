@@ -1,0 +1,411 @@
+*{
+  padding: 0;
+  margin: 0;
+font-family: 'Inter', sans-serif;
+color: white;
+}
+html{
+  scroll-behavior: smooth;
+}
+body{
+  
+    height: 100%;
+    width: 100%;
+    background-color: rgb(205, 180, 180);
+    /* background: linear-gradient(to right,
+          rgba(73, 157, 213, 0.9),
+          rgba(131, 188, 110, 0.9),
+          rgba(196, 198, 76, 0.9),
+          rgba(183, 119, 50, 0.9),
+          rgba(205, 85, 85, 0.9)); */
+}
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+#uppernavbar{
+  /* background-color: greenyellow; */
+  width: 100%;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  position: fixed;
+  top:0;
+  /* z-index: 1000; */
+  
+}
+body{
+  padding-top:80px;
+}
+
+#logo{
+  height: 100%;
+  width: 20%;
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: aqua;
+  font-size: x-large;
+  color: #00ffff;
+    text-shadow: 0 0 8px #00ffff;
+    /* border: 1px solid white; */
+}
+
+
+#navbar {
+  /* background-color: greenyellow; */
+  /* background-color: red; */
+  /* margin-left: 20%; */
+  height: 100%;
+  width: 60%;
+  /* border-bottom: 2px solid #dadada; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: rgba(0, 0, 0, 0.886)
+}
+#IntroductionBoxchild {
+  width: 50%;
+  /* height: 8%; */
+  background-color: rgb(144, 12, 34);
+  display: flex;
+  justify-items: center;
+  flex-direction: column;
+  /* flex-wrap: wrap; */
+  text-align: left;
+  padding-top: 55px;
+  background-color: rgb(2, 1, 1);
+
+}
+@media(max-width:450px){
+  #IntroductionBox {
+    
+    }
+#right{
+  width: 50%;
+}
+#IntroductionBoxchild{
+  width: 50%;
+}
+
+
+
+}
+#imgbox {
+  width: 40%;
+  aspect-ratio: 1/1;
+  background-color: rgb(189, 168, 45);
+  border-radius: 50%;
+  overflow: hidden;
+  margin-top: 100px;
+ border: 5px solid aqua;
+  box-shadow: 0 0 8px #00ffff;
+  margin-left: 30%;
+  margin-top: 55px;
+}
+
+#imgbox img{ 
+  
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    
+}
+
+
+#right{
+  width:40%;
+  height:100%;
+  background-color: rgb(0, 0, 0);  
+  /* border: 2px solid white; */
+  /* margin-right: 10px; */
+  
+
+}
+
+
+a{
+  text-decoration: none;
+color: rgb(187, 160, 110);
+/* font-weight: 700; */
+
+font-size: 120%;
+color: rgb(202, 211, 195);
+}
+
+a:hover{
+  color: rgb(167, 141, 141);
+    color: #00ffff;
+    color: #00ffff;
+      text-shadow: 0 0 10px #00ffff;
+  font-size:150%;
+  
+}
+#IntroductionBox {
+  background-color:transparent;
+  height: 708px;
+  width: 100%;
+  display: flex;
+ justify-content: center;
+ /* justify-content:space-between; */
+ background-color: rgb(0, 0, 0);
+ /* margin-top: 60px; */
+}
+
+i{
+  margin-left: 15%;
+}
+h1{
+  margin-top: 20px;
+  color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+    margin-left: 15%;
+}
+h2{
+  margin-top: 3px;
+  margin-left: 15%;
+  
+ 
+}
+p{
+
+  margin-top: 20px;
+  margin-left: 15%;
+}
+
+h3,h5,p{
+  color: rgb(204, 194, 194);
+}
+
+#a{
+  background-color: rgb(0, 0, 0);
+  height: auto;
+  width: 100%;
+  /* border-top: 2px solid rgb(138, 108, 108); */
+  display: flex;
+  justify-content: center;
+}
+
+#aboutstory {
+  width: 70%;
+  margin-top: 20px;
+  /* height: auto; */
+  min-height: 600px;
+    height: auto;
+  /* border: 2px solid white; */
+  margin-left:15% ;
+
+}
+#ProjectBox{
+  background-color: rgb(0, 0, 0);
+
+  height: 900px;
+  width: 100%;
+  display: flex;
+ 
+}
+
+/* 
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /* 4 columns */
+  /* grid-template-rows: repeat(3, auto); */
+  /* 3 rows */
+  /* gap: 10px;
+  max-width: 900px;
+  margin: auto; */
+  
+/* }  */
+/* 
+.skill-box {
+  background: #111;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  border:2px solid aqua;
+  box-shadow: 0 0 10 #00ffff;
+  font-size: 16px;
+} */
+  
+/* 
+.skill-box{
+  background-color: rgb(0, 0, 0);
+  margin: 2px;
+  width: 200px;
+  height: 50px;
+  text-align: center;
+  border-radius: 10px;
+  border: 2px solid aqua;
+  box-shadow: 0 0 8 #00ffff;
+  padding-top: 25px;
+margin-left: 130%;
+} */
+
+#Contact{
+  background-color: rgb(0, 0, 0);
+  width: 100%;
+  height: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#contactcontain{
+  width: 80%;
+  height: 60%;
+  background-color: black;
+}
+section{
+  scroll-margin-top: 80px;
+}
+/* 
+ @media  (max-width: 450px) { 
+   #Certificates {
+    display: none;
+
+} } */
+
+  /* #Skill{
+    display: none;
+  } */
+
+  
+
+button{
+  background-color: #00ffff;
+  height: 20px;
+  width: 100px;
+  border-radius: 5px;
+  margin-top: 5px;
+  margin-left: 15%;
+  color: black;
+}
+ 
+/* 
+#icon{
+   /* background-color: #00ffff;  
+  height: 80px;
+  width: 100%;
+  border: 1px solid aqua;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-evenly;
+} */
+span{
+  color: #00ffff;
+  text-shadow: 0 0 8px #00ffff;
+  
+}
+
+@media(max-width:600px) {
+  #navbar {
+    font-size: small;
+
+
+  }
+  #IntroductionBox{
+    width: 100%;
+  }
+
+  h1 {
+    font-size: medium;
+  }
+
+  h2 {
+    font-size: small;
+  }
+
+  #hidekaro{
+    display: none;
+  }
+
+  #right {
+    width: 40%;
+  }
+
+  #logo {
+    display: none;
+
+  }
+
+  #navbar {
+    /* margin-left: default; */
+    width: 1500px;
+    margin-right: 10%;
+    /* z-index: 1000; */
+    /* position: fixed; */
+  }
+
+
+i {
+  margin-left: 15%;
+}
+
+h1 {
+  margin-top: 20px;
+  color: #00ffff;
+  text-shadow: 0 0 8px #00ffff;
+  margin-left: 15%;
+}
+
+h2 {
+  margin-top: 3px;
+  margin-left: 15%;
+
+}
+
+p ,h2 ,h1 ,i , button {
+
+  /* margin-top: 20px; */
+  margin-left: 0px;
+}
+
+
+
+}
+
+#about-content{
+display: flex;
+justify-content: center;
+
+}
+
+
+
+#ProjectBox{
+  display: flex;
+  justify-content: center;
+  justify-content: space-evenly;
+  height: 100%;
+  width: 100%;
+  background-color: red;
+  
+}
+
+#aboutmeheading{
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+}
+#aboutmetext{
+  align-items: center;
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+  font-weight: 800;
+  font-size: x-large;
+}
+
+#aboutstory{
+  
+      text-align: justify;
+      text-justify: inter-word;
+    
+}
+
